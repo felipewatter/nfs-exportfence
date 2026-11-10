@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "nfs-exportfence"
+version = "1.0.0"
+description = "Offline Linux NFS exports policy analyzer and regression gate"
+readme = "README.md"
+requires-python = ">=3.11"
+license = "MIT"
+authors = [{name = "Felipe Silva"}]
+keywords = ["security", "nfs", "exports", "linux", "devsecops", "sarif", "audit"]
+classifiers = ["Programming Language :: Python :: 3", "Operating System :: OS Independent", "Topic :: Security"]
+
+[project.scripts]
+nfs-exportfence = "exportfence.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]

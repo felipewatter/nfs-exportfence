@@ -1,0 +1,11 @@
+{
+  "schema_version": 1,
+  "sensitive_paths": ["/srv/critical"],
+  "approved_rw_paths": [],
+  "allowed_client_networks": ["192.0.2.0/24"],
+  "block_anonymous": true,
+  "minimum_ipv4_prefix": 24,
+  "minimum_ipv6_prefix": 64,
+  "require_krb5p_for_sensitive": true,
+  "require_mtls_for_sensitive": true
+}

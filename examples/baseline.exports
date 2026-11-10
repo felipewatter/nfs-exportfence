@@ -1,0 +1,3 @@
+# Exemplo completamente sintético. Produção não deve ser versionada.
+/srv/public 192.0.2.0/28(ro,sync,root_squash,sec=krb5p,xprtsec=mtls)
+/srv/critical 192.0.2.10(ro,sync,root_squash,sec=krb5p,xprtsec=mtls)
